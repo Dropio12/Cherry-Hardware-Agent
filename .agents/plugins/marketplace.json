@@ -1,0 +1,20 @@
+{
+  "name": "cherryhardware",
+  "interface": {
+    "displayName": "cherryhardware"
+  },
+  "plugins": [
+    {
+      "name": "cherryhardware",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development & Code Tools"
+    }
+  ]
+}
