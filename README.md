@@ -3,7 +3,6 @@
 [![CI](https://github.com/dropio12/cherryhardware/actions/workflows/ci.yml/badge.svg)](https://github.com/dropio12/cherryhardware/actions/workflows/ci.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![Mentioned in Awesome KiCad](https://awesome.re/mentioned-badge.svg)](https://github.com/joanbono/awesome-kicad)
 
 AI-powered design review for KiCad. Analyzes schematics, PCB layouts, and Gerbers — catches real bugs before you order boards.
 
